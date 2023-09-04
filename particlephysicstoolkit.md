@@ -12,6 +12,13 @@ The latest version of the <em>FeynRules</em> package can be found
   <li><b><em>FeynCalc-*:</em></b></li><hr>
 The latest version of the <em>FeynRules</em> package can be found
 <hr>
+<li><b><em>FormCalc-*:</em></b></li><hr>
+The latest version of the <em>FeynRules</em> package can be found
+<hr>
+<li><b><em>LoopTools-*:</em></b></li><hr>
+The latest version of the <em>FeynRules</em> package can be found
+<hr>
+
 </ul>
 
 

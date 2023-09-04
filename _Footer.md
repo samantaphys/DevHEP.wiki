@@ -1,1 +1,1 @@
-Copyright Subrata Samanta, IIT kanpur
+<p>Copyright &copy <em>Subrata Samanta</em>, Indian Institute of Technology Kanpur.</p>

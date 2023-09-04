@@ -5,8 +5,8 @@
 <ul>
   <li><b><em>FeynRules-2.3:</em></b></li><hr>
    <p>The latest version of the <em>FeynRules</em> package can be found <a href="https://github.com/HEPcodes/FeynRules">https://github.com/HEPcodes/FeynRules</a>. You have to write a Model file (like <em>SM.fr</em> for Standard Model) where the lagrangian and the description of the particles are specified. Now the <em>FeynRules</em> automatically generates the corresponding Feynman rules, which are needed for further calculations.
-  <li>Item 2</li>
-  <li>Item 3</li>
+  <li><b><em>FeynArts-2.11:</em></b></li><hr>
+  <li>I<b><em>FeynCalc-x:</em></b></li><hr>
 </ul>
 
 
